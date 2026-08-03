@@ -8,6 +8,7 @@ from app.api.v1.admin import router as admin_router
 from app.api.v1.vehicles import router as vehicles_router
 from app.api.v1.road_memory import router as road_memory_router
 from app.api.v1.routes import router as routes_router
+from app.api.v1.analytics import router as analytics_router
 
 api_router = APIRouter(prefix="/api/v1")
 api_router.include_router(auth_router)
@@ -19,3 +20,4 @@ api_router.include_router(admin_router)
 api_router.include_router(vehicles_router)
 api_router.include_router(road_memory_router)
 api_router.include_router(routes_router)
+api_router.include_router(analytics_router)

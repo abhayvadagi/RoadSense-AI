@@ -12,6 +12,7 @@ import { HazardsPage } from './pages/HazardsPage';
 import { RoadMemoryPage } from './pages/RoadMemoryPage';
 import { RouteOptimizerPage } from './pages/RouteOptimizerPage';
 import { PredictiveMaintenancePage } from './pages/PredictiveMaintenancePage';
+import { ComprehensiveAnalyticsPage } from './pages/ComprehensiveAnalyticsPage';
 
 function AppContent() {
   const [activeTab, setActiveTab] = useState('user');
@@ -29,6 +30,7 @@ function AppContent() {
         {/* Main Content Viewport */}
         <main className="flex-1 overflow-y-auto">
           {activeTab === 'user' && <UserDashboard setActiveTab={setActiveTab} />}
+          {activeTab === 'analytics' && <ComprehensiveAnalyticsPage />}
           {activeTab === 'admin' && <AdminDashboard />}
           {activeTab === 'trips' && <TripsPage />}
           {activeTab === 'predictive-maintenance' && <PredictiveMaintenancePage />}

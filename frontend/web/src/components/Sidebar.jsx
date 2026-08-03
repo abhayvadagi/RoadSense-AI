@@ -1,9 +1,10 @@
 import React from 'react';
-import { LayoutDashboard, MapPin, AlertTriangle, ShieldCheck, Activity, Smartphone, Server, Database, Compass, Wrench } from 'lucide-react';
+import { LayoutDashboard, MapPin, AlertTriangle, ShieldCheck, Activity, Smartphone, Server, Database, Compass, Wrench, BarChart3 } from 'lucide-react';
 
 export const Sidebar = ({ activeTab, setActiveTab }) => {
   const menuItems = [
     { id: 'user', label: 'User Dashboard', icon: LayoutDashboard },
+    { id: 'analytics', label: 'Analytics Hub', icon: BarChart3 },
     { id: 'predictive-maintenance', label: 'ML Predictions', icon: Wrench },
     { id: 'trips', label: 'Live GPS & Trips', icon: MapPin },
     { id: 'route-optimizer', label: 'Route Optimizer', icon: Compass },
@@ -51,16 +52,16 @@ export const Sidebar = ({ activeTab, setActiveTab }) => {
           </div>
           <div className="space-y-1.5 text-[11px] text-slate-400">
             <div className="flex justify-between">
-              <span className="flex items-center gap-1"><Server className="w-3 h-3 text-slate-500"/> PyTorch LSTM</span>
+              <span className="flex items-center gap-1"><BarChart3 className="w-3 h-3 text-slate-500"/> Spatial Maps</span>
+              <span className="text-blue-400 font-mono">Active</span>
+            </div>
+            <div className="flex justify-between">
+              <span className="flex items-center gap-1"><Wrench className="w-3 h-3 text-slate-500"/> PyTorch / XGB</span>
               <span className="text-teal-400 font-mono">Active</span>
             </div>
             <div className="flex justify-between">
-              <span className="flex items-center gap-1"><Wrench className="w-3 h-3 text-slate-500"/> XGBoost RUL</span>
-              <span className="text-emerald-400 font-mono">Active</span>
-            </div>
-            <div className="flex justify-between">
               <span className="flex items-center gap-1"><Compass className="w-3 h-3 text-slate-500"/> A* Optimizer</span>
-              <span className="text-blue-400 font-mono">Active</span>
+              <span className="text-indigo-400 font-mono">Active</span>
             </div>
             <div className="flex justify-between">
               <span className="flex items-center gap-1"><Database className="w-3 h-3 text-slate-500"/> Road Memory</span>

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Sun, Moon, Shield, Navigation, Car, LogOut, Cpu, KeyRound, CheckCircle, Database, Compass, Wrench } from 'lucide-react';
+import { Sun, Moon, Shield, Navigation, Car, LogOut, Cpu, KeyRound, CheckCircle, Database, Compass, Wrench, BarChart3 } from 'lucide-react';
 import { useTheme } from '../context/ThemeContext';
 import { useAuth } from '../context/AuthContext';
 
@@ -28,68 +28,68 @@ export const Navbar = ({ activeTab, setActiveTab }) => {
       <div className="hidden md:flex items-center gap-1 bg-slate-950/60 p-1.5 rounded-xl border border-slate-800">
         <button
           onClick={() => setActiveTab('user')}
-          className={`px-4 py-1.5 rounded-lg text-sm font-medium transition-all ${
+          className={`px-3.5 py-1.5 rounded-lg text-sm font-medium transition-all ${
             activeTab === 'user'
               ? 'bg-indigo-600 text-white shadow-md shadow-indigo-600/30'
               : 'text-slate-400 hover:text-slate-200 hover:bg-slate-800/50'
           }`}
         >
-          User Dashboard
+          Dashboard
+        </button>
+
+        <button
+          onClick={() => setActiveTab('analytics')}
+          className={`px-3.5 py-1.5 rounded-lg text-sm font-medium transition-all flex items-center gap-1.5 ${
+            activeTab === 'analytics'
+              ? 'bg-blue-600 text-white shadow-md shadow-blue-600/30'
+              : 'text-slate-400 hover:text-slate-200 hover:bg-slate-800/50'
+          }`}
+        >
+          <BarChart3 className="w-4 h-4 text-blue-300" /> Analytics Hub
         </button>
 
         <button
           onClick={() => setActiveTab('predictive-maintenance')}
-          className={`px-4 py-1.5 rounded-lg text-sm font-medium transition-all flex items-center gap-1.5 ${
+          className={`px-3.5 py-1.5 rounded-lg text-sm font-medium transition-all flex items-center gap-1.5 ${
             activeTab === 'predictive-maintenance'
               ? 'bg-teal-600 text-white shadow-md shadow-teal-600/30'
               : 'text-slate-400 hover:text-slate-200 hover:bg-slate-800/50'
           }`}
         >
-          <Wrench className="w-4 h-4 text-teal-300" /> AI Predictions
+          <Wrench className="w-4 h-4 text-teal-300" /> ML Predictions
         </button>
 
         <button
           onClick={() => setActiveTab('route-optimizer')}
-          className={`px-4 py-1.5 rounded-lg text-sm font-medium transition-all flex items-center gap-1.5 ${
+          className={`px-3.5 py-1.5 rounded-lg text-sm font-medium transition-all flex items-center gap-1.5 ${
             activeTab === 'route-optimizer'
-              ? 'bg-blue-600 text-white shadow-md shadow-blue-600/30'
+              ? 'bg-indigo-600 text-white shadow-md shadow-indigo-600/30'
               : 'text-slate-400 hover:text-slate-200 hover:bg-slate-800/50'
           }`}
         >
-          <Compass className="w-4 h-4 text-blue-300" /> Route Optimizer
+          <Compass className="w-4 h-4 text-indigo-300" /> Optimizer
         </button>
 
         <button
           onClick={() => setActiveTab('road-memory')}
-          className={`px-4 py-1.5 rounded-lg text-sm font-medium transition-all flex items-center gap-1.5 ${
+          className={`px-3.5 py-1.5 rounded-lg text-sm font-medium transition-all flex items-center gap-1.5 ${
             activeTab === 'road-memory'
               ? 'bg-purple-600 text-white shadow-md shadow-purple-600/30'
               : 'text-slate-400 hover:text-slate-200 hover:bg-slate-800/50'
           }`}
         >
-          <Database className="w-4 h-4 text-purple-300" /> Road Memory
-        </button>
-
-        <button
-          onClick={() => setActiveTab('hazards')}
-          className={`px-4 py-1.5 rounded-lg text-sm font-medium transition-all ${
-            activeTab === 'hazards'
-              ? 'bg-indigo-600 text-white shadow-md shadow-indigo-600/30'
-              : 'text-slate-400 hover:text-slate-200 hover:bg-slate-800/50'
-          }`}
-        >
-          Road Hazards
+          <Database className="w-4 h-4 text-purple-300" /> Memory
         </button>
 
         <button
           onClick={() => setActiveTab('admin')}
-          className={`px-4 py-1.5 rounded-lg text-sm font-medium transition-all flex items-center gap-1.5 ${
+          className={`px-3.5 py-1.5 rounded-lg text-sm font-medium transition-all flex items-center gap-1.5 ${
             activeTab === 'admin'
               ? 'bg-emerald-600 text-white shadow-md shadow-emerald-600/30'
               : 'text-slate-400 hover:text-slate-200 hover:bg-slate-800/50'
           }`}
         >
-          <Shield className="w-4 h-4" /> Fleet Admin
+          <Shield className="w-4 h-4" /> Admin
         </button>
       </div>
 

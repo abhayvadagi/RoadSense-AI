@@ -89,6 +89,15 @@ export const api = {
     return res.json();
   },
 
+  // Comprehensive Analytics API
+  async getComprehensiveAnalytics() {
+    const res = await fetch(`${API_BASE_URL}/analytics/comprehensive`, {
+      headers: getHeaders(),
+    });
+    if (!res.ok) return null;
+    return res.json();
+  },
+
   // Route Optimizer API
   async optimizeRoute(originLat, originLon, destLat, destLon, preferredMode = 'balanced', vehicleId = null) {
     const res = await fetch(`${API_BASE_URL}/routes/optimize`, {
